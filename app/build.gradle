@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ndicthub.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.ndicthub.app'
+        minSdk 21            // Android 5.0+
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // No native (.so) code => one universal APK runs on both 32-bit and 64-bit devices
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
